@@ -1,0 +1,9 @@
+// Auto-generated lexicon header for 570 words with 44-phoneme byte codes (corrected rules)
+// Compact storage: byte codes; decode to names at print.
+#pragma once
+#include <Arduino.h>
+
+struct Lex { const char* w; const uint8_t* ph; uint8_t len; };
+
+extern const Lex LEX[];
+extern const uint16_t LEX_COUNT;

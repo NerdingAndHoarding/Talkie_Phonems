@@ -1,0 +1,24 @@
+Serial Monitor settings:
+- Baud: 115200
+- Line ending: Newline (or Both NL & CR)
+- Tokens: space-separated
+
+Quick tests:
+a
+b a d
+thnv thv
+ow
+
+Category sweeps:
+b d f g h j k l m n p r s t v w y z
+thnv thv ng sh ch zh whwb
+a e i o u
+A E I O U
+oo OO ow oy
+ar Ar ir or ur
+
+All phonemes in one line:
+b d f g h j k l m n p r s t v w y z thnv thv ng sh ch zh whwb a e i o u A E I O U oo OO ow oy ar Ar ir or ur
+
+Hex mode (optional):
+01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F 10 11 12 13 14 15 16 17 18 19 1A 1B 1C 1D 1E 1F 20 21 22 23 24 25 26 27 28 29 2A 2B 2C

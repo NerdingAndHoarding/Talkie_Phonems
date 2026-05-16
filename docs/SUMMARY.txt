@@ -1,0 +1,14 @@
+Included fixes:
+- Serial hex-vs-names fallback: if a line looks hex but parses 0 tokens, fall back to names (so 'a' now speaks /a/).
+- Minimal exception lexicon: replaces original lexicon with a curated set of English irregulars.
+
+Project notes:
+- Originals 'lexicon.h/.cpp' are renamed to '*.disabled' so they don't compile.
+- Sketch now includes 'lexicon_min.h'.
+
+Lexicon size: 66 entries.
+
+Changes in v18:
+- Added persistent Serial input modes: [word] (default), [ph], [hex].
+- Default mode now treats tokens as words only; fixes 'i' (pronoun) being misread as a phoneme.
+- Commands are case-insensitive; brackets optional.
